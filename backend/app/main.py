@@ -1,0 +1,24 @@
+
+from fastapi import FastAPI
+
+app = FastAPI(
+    title="SmartPrint Platform API",
+    description="Multi-Machine Smart Printing Management System",
+    version="1.0.0"
+)
+
+@app.get("/")
+def home():
+    return {
+        "message": "Welcome to SmartPrint Platform",
+        "platform": "SmartPrint",
+        "status": "Running"
+    }
+
+@app.get("/health")
+def health_check():
+    return {
+        "status": "healthy",
+        "service": "SmartPrint Backend"
+}
+  
