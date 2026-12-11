@@ -1,1 +1,0 @@
-# SmartPrint Platform API Routes
