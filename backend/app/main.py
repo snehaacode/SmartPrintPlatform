@@ -1,6 +1,6 @@
 
 from fastapi import FastAPI
-
+from app.routes import all_routers
 app = FastAPI(
     title="SmartPrint Platform API",
     description="Multi-Machine Smart Printing Management System",
