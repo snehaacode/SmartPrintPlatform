@@ -6,7 +6,8 @@ app = FastAPI(
     description="Multi-Machine Smart Printing Management System",
     version="1.0.0"
 )
-
+for router in all_routers:
+    app.include_router(router)
 @app.get("/")
 def home():
     return {
